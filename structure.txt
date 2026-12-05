@@ -1,0 +1,80 @@
+/taskshare
+│
+├── /sql
+│   └── DB_connection.php    ← Connexion PDO à la base de données 
+│
+├── /page
+│   ├── login.php             ← Page de connexion 
+│   ├── register.php          ← Page d’inscription 
+│   ├── Conditions_génerales.php 
+│   ├── Politique_de_confidentialité.php 
+│   ├── Politique_user.php 
+│   ├── reset_password.php    ← Formulaire de réinitialisation  
+│   ├── forget_password.php    ← Formulaire de réinitialisation 2 
+│   ├── update_profile.php    ← Formulaire de profil
+│   ├── dashboard.php         ← Liste des tâches (filtrable) 
+│   ├── tasks.php          ← Voir mes taches 
+│   ├── add_task.php          ← Création de tâche 
+│   ├── delete_task.php          ← Supprimer une tache 
+│   ├── edit_task.php         ← Modification de tâche 
+│  
+│
+│
+├── /includes
+│   ├── header.php            ← Header commun avec sécurité
+│   ├── footer.php            ← Footer commun
+│   ├── form_csrf.php         ← Inclut le token CSRF dans les forms 
+│
+├── /css 
+│   └── bootstrap.css 
+│     
+├── /img
+│   └── user.png        
+│
+│
+│
+├── logout.php               ← Déconnexion 
+├── index.php                ← Accueil 
+├── .htaccess                ← Redirections, sécurité, HTTPS
+├── structure.txt            ← La structure du projet 
+├── README.md                ← Documentation utilisateur 
+└── SECURITE.md              ← Rapport des protections XSS, CSRF, SQLi
+
+
+
+
+
+
+
+
+
+  taskshare/
+  ├── assets/
+  │   ├── css/
+  │   │   ├── bootstrap.css
+  │   │   ├── style.css
+  │   ├── js/
+  │       ├── bootstrap.bundle.min.js
+  ├── config/
+  │   ├── database.php
+  ├── includes/
+  │   ├── header.php
+  │   ├── footer.php
+  │   ├── functions.php
+  ├── index.php
+  ├── tasks.php
+  ├── create_task.php
+  ├── edit_task.php
+  ├── delete_task.php
+  ├── login.php
+  ├── register.php
+  ├── forgot_password.php
+  ├── reset_password.php
+  ├── edit_profile.php
+  └── logout.php
+  ```
+
+- **Base de données :**
+  - **Tables principales :**
+    - `utilisateurs` : Stocke les informations des utilisateurs (nom, email, mot de passe, ..).
+    - `taches` : Stocke les tâches associées à chaque utilisateur (titre, description, statut,).

@@ -1,0 +1,185 @@
+/* Général */
+body {
+    background-color: #f4f4f4; /* Couleur de fond de la page */
+    font-family: Arial, sans-serif; /* Police de caractères utilisée */
+    padding: 40px; /* Espacement intérieur autour du contenu */
+    margin: 0; /* Suppression des marges par défaut */
+}
+
+/* Conteneur principal */
+.register-container {
+    max-width: 400px; /* Largeur maximale du conteneur */
+    margin: auto; /* Centrage horizontal du conteneur */
+    background-color: #ffffff; /* Couleur de fond du conteneur */
+    padding: 30px; /* Espacement intérieur du conteneur */
+    border-radius: 8px; /* Coins arrondis du conteneur */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Ombre portée pour donner de la profondeur */
+}
+
+h2 {
+    text-align: center; /* Centrage du texte du titre */
+    color: #333; /* Couleur du texte du titre */
+}
+
+/* Messages */
+.message {
+    padding: 10px; /* Espacement intérieur des messages */
+    margin-bottom: 15px; /* Marge inférieure pour espacer les messages */
+    border-radius: 4px; /* Coins arrondis des messages */
+    text-align: center; /* Centrage du texte des messages */
+}
+
+.message.error {
+    background-color: #ffdddd; /* Couleur de fond pour les messages d'erreur */
+    color: #d8000c; /* Couleur du texte pour les messages d'erreur */
+    border: 1px solid #d8000c; /* Bordure rouge pour les messages d'erreur */
+}
+
+.message.success {
+    background-color: #ddffdd; /* Couleur de fond pour les messages de succès */
+    color: #270; /* Couleur du texte pour les messages de succès */
+    border: 1px solid #270; /* Bordure verte pour les messages de succès */
+}
+
+/* Formulaire */
+form {
+    display: flex; /* Utilisation de flexbox pour le layout */
+    flex-direction: column; /* Orientation verticale des éléments du formulaire */
+}
+
+label {
+    margin-top: 10px; /* Marge supérieure pour espacer les labels */
+    font-weight: bold; /* Texte en gras pour les labels */
+    color: #333; /* Couleur du texte des labels */
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 10px; /* Espacement intérieur des champs de saisie */
+    margin-top: 5px; /* Marge supérieure pour espacer les champs de saisie */
+    border: 1px solid #ccc; /* Bordure grise pour les champs de saisie */
+    border-radius: 4px; /* Coins arrondis des champs de saisie */
+}
+
+/* Boutons */
+.form-buttons {
+    display: flex; /* Utilisation de flexbox pour le layout des boutons */
+    justify-content: space-between; /* Espacement entre les boutons */
+    margin-top: 20px; /* Marge supérieure pour espacer les boutons du reste du formulaire */
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 10px 20px; /* Espacement intérieur des boutons */
+    border: none; /* Suppression de la bordure par défaut des boutons */
+    border-radius: 4px; /* Coins arrondis des boutons */
+    cursor: pointer; /* Changement du curseur au survol pour indiquer que c'est cliquable */
+}
+
+input[type="submit"] {
+    background-color: #28a745; /* Couleur de fond verte pour le bouton d'inscription */
+    color: white; /* Couleur du texte du bouton d'inscription */
+}
+
+input[type="reset"] {
+    background-color: #6c757d; /* Couleur de fond grise pour le bouton de réinitialisation */
+    color: white; /* Couleur du texte du bouton de réinitialisation */
+}
+
+/* Mentions */
+.mentions, .connexion-lien {
+    font-size: 0.9em; /* Taille de police réduite pour les mentions et liens de connexion */
+    text-align: center; /* Centrage du texte */
+    margin-top: 20px; /* Marge supérieure pour espacer des éléments précédents */
+}
+
+.mentions a, .connexion-lien a {
+    color: #007bff; /* Couleur des liens */
+    text-decoration: none; /* Suppression du soulignement des liens */
+}
+
+
+
+
+
+
+/* Style général pour le corps de la page de connexion */
+.login-body {
+    background-color: #f4f4f4; /* Couleur de fond de la page */
+    display: flex; /* Utilisation de flexbox pour centrer le formulaire */
+    justify-content: center; /* Centrage horizontal */
+    align-items: center; /* Centrage vertical */
+    height: 100vh; /* Hauteur de la fenêtre */
+    margin: 0; /* Suppression des marges par défaut */
+}
+
+/* Style pour le formulaire de connexion */
+form {
+    background-color: #ffffff; /* Couleur de fond du formulaire */
+    padding: 30px; /* Espacement intérieur du formulaire */
+    border-radius: 8px; /* Coins arrondis du formulaire */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Ombre portée pour donner de la profondeur */
+    width: 300px; /* Largeur fixe du formulaire */
+}
+
+/* Style pour les titres */
+h3.display-4 {
+    text-align: center; /* Centrage du titre */
+    color: #333; /* Couleur du texte du titre */
+    margin-bottom: 20px; /* Marge inférieure pour espacer du reste du formulaire */
+}
+
+/* Style pour les labels des champs de saisie */
+.form-label {
+    font-weight: bold; /* Texte en gras pour les labels */
+    color: #333; /* Couleur du texte des labels */
+}
+
+/* Style pour les champs de saisie */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%; /* Largeur complète des champs */
+    padding: 10px; /* Espacement intérieur des champs */
+    margin-top: 5px; /* Marge supérieure pour espacer les champs */
+    border: 1px solid #ccc; /* Bordure grise pour les champs */
+    border-radius: 4px; /* Coins arrondis des champs */
+}
+
+/* Style pour les boutons */
+.btn {
+    background-color: #28a745; /* Couleur de fond verte pour le bouton */
+    color: white; /* Couleur du texte du bouton */
+    border: none; /* Suppression de la bordure par défaut */
+    padding: 10px; /* Espacement intérieur du bouton */
+    border-radius: 4px; /* Coins arrondis du bouton */
+    cursor: pointer; /* Changement du curseur au survol */
+    width: 100%; /* Largeur complète du bouton */
+    margin-top: 10px; /* Marge supérieure pour espacer du reste du formulaire */
+}
+
+/* Style pour les alertes */
+.alert {
+    padding: 10px; /* Espacement intérieur des alertes */
+    margin-bottom: 15px; /* Marge inférieure pour espacer les alertes */
+    border-radius: 4px; /* Coins arrondis des alertes */
+}
+
+/* Style pour les alertes d'erreur */
+.alert-danger {
+    background-color: #ffdddd; /* Couleur de fond pour les alertes d'erreur */
+    color: #d8000c; /* Couleur du texte pour les alertes d'erreur */
+    border: 1px solid #d8000c; /* Bordure rouge pour les alertes d'erreur */
+}
+
+/* Style pour les alertes de succès */
+.alert-success {
+    background-color: #ddffdd; /* Couleur de fond pour les alertes de succès */
+    color: #270; /* Couleur du texte pour les alertes de succès */
+    border: 1px solid #270; /* Bordure verte pour les alertes de succès */
+}
+
+
+
+
